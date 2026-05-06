@@ -11,7 +11,7 @@
 [![Parameters](https://img.shields.io/badge/Parameters-1%2C727-purple?style=flat-square)]()
 
 **Md Shihab Reza**¹ · **Dr. Muhammad Hasibur Rashid Chayon**²  
-¹ North South University, Dhaka, Bangladesh  
+¹ North South University (NSU), Dhaka, Bangladesh  
 ² American International University-Bangladesh (AIUB), Dhaka, Bangladesh
 
 </div>
