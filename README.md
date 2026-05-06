@@ -278,14 +278,14 @@ pip install -r requirements.txt
 
 ## Citation
 
-If you use DMSA-CloudNet or build upon this work, please cite:
+This paper is currently unpublished. If you use this code or build upon this work, please cite:
 
 ```bibtex
-@article{reza2026dmsacloudnet,
+@misc{reza2026dmsacloudnet,
   title        = {DMSA-CloudNet: Dilated Multi-Scale Attention for Ultra-Lightweight Ground-Based Cloud Segmentation},
   author       = {Reza, Md Shihab and Chayon, Muhammad Hasibur Rashid},
-  journal      = {arXiv preprint},
   year         = {2026},
+  note         = {Code available at https://github.com/ShihabRezaAdit/DMSA-CloudNet},
   institution  = {North South University and American International University-Bangladesh (AIUB), Dhaka, Bangladesh}
 }
 ```
